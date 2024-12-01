@@ -1,5 +1,5 @@
 # Meeting Minutes-2
-Date/Location: 13-Aug-2020, Discord 
+Date/Location: 7-october-2024, Discord 
 Attendees: Abdullah Al Sayem, Asman Farhad
 Start Time: 9.45pm End Time: 10:10pm
 ## Decisions
