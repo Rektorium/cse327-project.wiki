@@ -1,6 +1,7 @@
-# Meeting agenda
+# Meeting agenda 2
+date/Location: 23-oct-2024
 ## General Items
-Allocate two members to create Use case diagram.
+Allocate two members to create a Use case diagram.
 
 Allocate two/three members to complete the use case details.
 
