@@ -375,3 +375,11 @@ Usability:
 • Proper use of the latest and most effective UX design trends
 
 • Goal to make the user interface as intuitive as possible giving a memorable user experience.
+
+# Appendix A
+
+## Glossary
+
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The
+software requirements specification lays out functional and non-functional requirements, and it may include a
+set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
