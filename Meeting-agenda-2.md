@@ -1,5 +1,5 @@
 # Meeting agenda 2
-date/Location: 23-oct-2024
+date/Location: 7-oct-2024
 ## General Items
 Allocate two members to create a Use case diagram.
 
