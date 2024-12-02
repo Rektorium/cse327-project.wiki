@@ -163,9 +163,9 @@ activities.
 
 **2.3 Operating Environment**
 
-• DBMS: PostgreSQL(SQL) or MongoDB(NoSQL)
+• DBMS: MYSQL(SQL) 
 
-• Web Development Framework: React and ExpressJS
+• Web Development Framework: Flusk
 
 • Authentication Service Provider: clerk.com
 
