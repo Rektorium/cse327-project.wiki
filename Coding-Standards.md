@@ -249,7 +249,7 @@ except DatabaseConnectionError as e:
 
 •	The table names in the database should be plural (e.g., events, clubs).
 
-Example:
+**Example:**
 
 python
 
